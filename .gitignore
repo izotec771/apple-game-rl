@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Model checkpoints
+models/**/*
+!models/**/
+!models/**/latest.zip
+models/*smoke*/
+
+# Training artifacts
+*.tfevents.*
+tensorboard/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
